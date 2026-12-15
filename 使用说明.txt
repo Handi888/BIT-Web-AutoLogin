@@ -1,0 +1,17 @@
+BIT-Web 自动登录  |  Windows 10 / 11 x64
+北京理工大学校园网非官方工具
+
+首次使用
+1. 连接学校的 BIT-Web 无线网络，在 Windows 中勾选“自动连接”。
+2. 双击 BIT-Web-AutoLogin.exe，填写本人的学号和校园网网页登录密码。
+3. 点击“保存并启用”。关闭设置窗口后，程序会在后台运行。以后登录 Windows 或重新连接 BIT-Web 时会自动检查网络。
+
+如果当前已经联网，程序会跳过登录。下次需要认证时才会验证密码。
+从开始菜单搜索“BIT-Web 自动登录”可查看状态、更新密码或停用并清除账户。
+
+安全提醒
+请只在自己的电脑和可信校园网中使用。学号、密码通过当前 Windows 账户加密存储。校园认证服务使用 HTTP，存在被监听或仿冒的风险。请勿分享本机配置、账号或密码。程序没有代码签名，建议核对发行页的 SHA-256。
+
+项目和详细说明
+https://github.com/Handi888/BIT-Web-AutoLogin
+https://github.com/Handi888/BIT-Web-AutoLogin/blob/main/SECURITY.md

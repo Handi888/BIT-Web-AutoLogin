@@ -1,0 +1,27 @@
+# Local build output
+/out/
+/dist/
+/bin/
+/obj/
+/.vs/
+*.user
+*.suo
+*.pdb
+*.exe
+*.zip
+
+# Windows profile, shortcuts, logs and local secrets
+*.lnk
+*.dpapi
+*.sealed
+*.log
+*.tmp
+*.key
+*.pfx
+*.pem
+.env
+.env.*
+last-attempt*
+paused*
+desktop.ini
+Thumbs.db
