@@ -199,7 +199,13 @@ namespace BitWeb
                 Console.WriteLine("Offline checks passed: "+passed);
                 return 0;
             }
-            catch(Exception e){Console.WriteLine(e.Message);return 1;}
+            catch(Exception e)
+            {
+                // Fixtures only. Show failing method names even without PDB files on CI.
+                Console.Error.WriteLine("Failure after {0} checks: {1} (0x{2:X8})",passed,e.GetType().Name,e.HResult);
+                Console.Error.WriteLine(e.StackTrace);
+                return 1;
+            }
             finally
             {
                 string root=Path.GetFullPath(AppPaths.TestRoot);
